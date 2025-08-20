@@ -63,6 +63,3 @@ Evaluate performance with R² and residual plots.
 However, the results show that the model has almost no predictive power when using only temperature (R² ≈ 0).
 This means the code works correctly, but the dataset requires more features for meaningful predictions.
 The project highlights the importance of experimenting with better models and more variables in real-world machine learning tasks.
-
-# Run the script
-python cold_drink_sales.py
