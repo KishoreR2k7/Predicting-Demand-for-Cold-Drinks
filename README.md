@@ -7,18 +7,18 @@ The dataset contains information such as temperature, sales, weekends, holidays,
 ## 📂 Dataset
 The dataset used: **`Cold_Drink_Sales.csv`** (200 rows × 10 columns)
 
-| Column | Description |
-|--------|-------------|
-| Day | Day number |
-| Temperature_C | Daily temperature in °C |
-| Sales | Number of cold drinks sold |
-| Weekend | Whether the day was a weekend (1 = Yes, 0 = No) |
-| Holiday | Whether the day was a holiday (1 = Yes, 0 = No) |
-| Advertisement_Spend | Money spent on advertisements |
-| Discount | Discount offered (%) |
-| Store_Location | Rural / Urban |
-| Competitor_Ads | Number of competitor ads |
-| Customer_Footfall | Number of customers visiting |
+| Column |
+|--------|
+| Day | 
+| Temperature_C |
+| Sales |
+| Weekend |
+| Holiday |
+| Advertisement_Spend |
+| Discount |
+| Store_Location |
+| Competitor_Ads |
+| Customer_Footfall |
 
 ## ⚙️ Steps in Code
 1. **Load dataset** using Pandas  
